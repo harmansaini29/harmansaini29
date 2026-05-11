@@ -11,7 +11,7 @@ Currently focused on:
 - Scalable Web Applications
 
 ---
-## 🚀 Tech Stack
+## ✨Tech Stack
 
 ### Frontend
 - React.js
