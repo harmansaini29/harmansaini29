@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="500" viewBox="0 0 1200 500"
+     style="display:block;border:0;outline:0;background:#07060d" overflow="hidden"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Slow animated purple and blue wave banner</title>
+  <desc id="desc">A dark gradient banner with a single flowing, softly glowing wave inspired by the supplied reference.</desc>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#07060d"/>
+      <stop offset=".56" stop-color="#0b0918"/>
+      <stop offset="1" stop-color="#17102d"/>
+    </linearGradient>
+    <linearGradient id="waveGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#54228f" stop-opacity=".55"/>
+      <stop offset=".48" stop-color="#8b4ce0" stop-opacity=".9"/>
+      <stop offset=".78" stop-color="#4c8fff" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#9b5cff" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="glowGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#54228f" stop-opacity="0"/>
+      <stop offset=".52" stop-color="#8039df" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#477cff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-100%" width="140%" height="300%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="fineGlow" x="-10%" y="-50%" width="120%" height="200%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+  </defs>
+
+  <rect x="-2" y="-2" width="1204" height="504" fill="url(#background)" stroke="none"/>
+  <path d="M0 340 C145 318 210 333 330 340
+           C470 350 540 345 650 326
+           C760 307 805 282 875 286
+           C955 291 980 315 1045 296
+           C1110 276 1140 284 1200 280
+           L1200 500 L0 500 Z"
+        fill="url(#glowGradient)" opacity=".72">
+    <animate attributeName="opacity" values=".55;.82;.55" dur="14s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Soft halo behind the exact flowing contour -->
+  <path d="M0 340 C145 318 210 333 330 340
+           C470 350 540 345 650 326
+           C760 307 805 282 875 286
+           C955 291 980 315 1045 296
+           C1110 276 1140 284 1200 280"
+        fill="none" stroke="#8746e8" stroke-width="9"
+        stroke-linecap="round" opacity=".24" filter="url(#softGlow)">
+    <animate attributeName="d"
+      values="M0 340 C145 318 210 333 330 340 C470 350 540 345 650 326 C760 307 805 282 875 286 C955 291 980 315 1045 296 C1110 276 1140 284 1200 280;
+              M0 351 C145 329 210 344 330 351 C470 361 540 356 650 337 C760 318 805 293 875 297 C955 302 980 326 1045 307 C1110 287 1140 295 1200 291;
+              M0 340 C145 318 210 333 330 340 C470 350 540 345 650 326 C760 307 805 282 875 286 C955 291 980 315 1045 296 C1110 276 1140 284 1200 280"
+      dur="18s" repeatCount="indefinite"/>
+  </path>
+
+  <g>
+    <path d="M0 340 C145 318 210 333 330 340
+             C470 350 540 345 650 326
+             C760 307 805 282 875 286
+             C955 291 980 315 1045 296
+             C1110 276 1140 284 1200 280"
+          fill="none" stroke="#7c42d5" stroke-width="3.2"
+          stroke-linecap="round" opacity=".55" filter="url(#fineGlow)"/>
+    <path d="M0 340 C145 318 210 333 330 340
+             C470 350 540 345 650 326
+             C760 307 805 282 875 286
+             C955 291 980 315 1045 296
+             C1110 276 1140 284 1200 280"
+          fill="none" stroke="url(#waveGradient)" stroke-width="1.65"
+          stroke-linecap="round" stroke-dasharray="18 8 70 12"
+          opacity=".95">
+      <animate attributeName="stroke-dashoffset" from="0" to="-216"
+               dur="26s" repeatCount="indefinite"/>
+      <animate attributeName="d"
+        values="M0 340 C145 318 210 333 330 340 C470 350 540 345 650 326 C760 307 805 282 875 286 C955 291 980 315 1045 296 C1110 276 1140 284 1200 280;
+                M0 351 C145 329 210 344 330 351 C470 361 540 356 650 337 C760 318 805 293 875 297 C955 302 980 326 1045 307 C1110 287 1140 295 1200 291;
+                M0 340 C145 318 210 333 330 340 C470 350 540 345 650 326 C760 307 805 282 875 286 C955 291 980 315 1045 296 C1110 276 1140 284 1200 280"
+        dur="18s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- A faint companion contour keeps the layered depth of the reference -->
+  <path d="M0 357 C180 338 260 359 405 356
+           C560 354 660 339 765 319
+           C865 300 900 307 980 322
+           C1060 337 1120 309 1200 310"
+        fill="none" stroke="#6e3cae" stroke-width="1"
+        opacity=".28">
+    <animate attributeName="d"
+      values="M0 357 C180 338 260 359 405 356 C560 354 660 339 765 319 C865 300 900 307 980 322 C1060 337 1120 309 1200 310;
+              M0 349 C180 330 260 351 405 348 C560 346 660 331 765 311 C865 292 900 299 980 314 C1060 329 1120 301 1200 302;
+              M0 357 C180 338 260 359 405 356 C560 354 660 339 765 319 C865 300 900 307 980 322 C1060 337 1120 309 1200 310"
+      dur="22s" repeatCount="indefinite"/>
+  </path>
+</svg>
