@@ -274,5 +274,4 @@ I'm always interested in building meaningful products, exploring emerging techno
   <br/>
   <sub>Mumbai, India · Harman Saini</sub>
 </p>
-<img src="assets/white-border.svg" width="100%" height="48" alt=""/>
 </div>
