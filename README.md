@@ -1,3 +1,4 @@
+<div style="border: 0.5in solid #ffffff; padding: 32px; box-sizing: border-box; background-color: #0d1117; color: #e6edf3;">
 
 <img src="assets/banner.svg" alt="Harman Saini — AI and Full-Stack Engineer" width="100%"/>
 
@@ -274,3 +275,5 @@ I'm always interested in building meaningful products, exploring emerging techno
   <br/>
   <sub>Mumbai, India · Harman Saini</sub>
 </p>
+
+</div>
