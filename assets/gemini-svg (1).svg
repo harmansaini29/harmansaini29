@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="1200" height="44" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6d28d9" stop-opacity="0" />
+      <stop offset="10%" stop-color="#7c3aed" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="1" />
+      <stop offset="85%" stop-color="#6366f1" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="coreGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0" />
+      <stop offset="12%" stop-color="#e9d5ff" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#c084fc" stop-opacity="1" />
+      <stop offset="88%" stop-color="#67e8f9" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#67e8f9" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="neonGlow" x="-5%" y="-150%" width="110%" height="400%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+  <path d="M 0 24 C 180 16, 340 30, 540 24 C 720 18, 860 12, 1020 22 C 1100 26, 1150 18, 1200 20" fill="none" stroke="url(#waveGrad)" stroke-width="5" opacity="0.45" filter="url(#neonGlow)" />
+
+  
+  <path d="M 0 26 C 200 20, 360 32, 560 26 C 740 20, 880 18, 1040 26 C 1120 29, 1160 22, 1200 23" fill="none" stroke="url(#waveGrad)" stroke-width="0.9" opacity="0.3" />
+
+  
+  <path d="M 0 24 C 180 16, 340 30, 540 24 C 720 18, 860 12, 1020 22 C 1100 26, 1150 18, 1200 20" fill="none" stroke="url(#waveGrad)" stroke-width="1.8" opacity="0.95" />
+
+  
+  <path d="M 0 24 C 180 16, 340 30, 540 24 C 720 18, 860 12, 1020 22 C 1100 26, 1150 18, 1200 20" fill="none" stroke="url(#coreGrad)" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="28 10 14 8 42 12" opacity="0.9" />
+</svg>
